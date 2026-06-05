@@ -1,0 +1,33 @@
+John Doe
+Email: john.doe@email.com | Phone: 555-0199 | Location: Seattle, WA
+
+SUMMARY
+Experienced Senior Software Engineer with over 6 years of expertise building distributed systems, cloud-native backend APIs, and microservices architectures. Focused on scalability, automation, and API performance.
+
+TECHNICAL SKILLS
+Languages: Python, Go, Java, SQL, Bash
+Cloud & DevOps: AWS (S3, EC2, ECS, Lambda), Docker, Kubernetes, Terraform, Git, CI/CD
+Databases: PostgreSQL, Redis, Qdrant Vector DB, MongoDB
+Frameworks: FastAPI, Flask, Gin-Gonic, Spring Boot
+
+WORK EXPERIENCE
+Senior Software Engineer | CloudTech Solutions (2022 - Present)
+- Architected and built high-performance, asynchronous REST microservices using Python and FastAPI, handling 15,000+ requests per second.
+- Migrated legacy monolithic backend applications into microservices deployed on AWS ECS with Docker, reducing infrastructure costs by 25%.
+- Implemented Elasticsearch and Qdrant database clusters to improve candidate search response times from 3.2 seconds to 80 milliseconds.
+- Mentored 4 junior backend developers on writing clean, testable code and implementing solid design patterns.
+
+Software Engineer | DevGroup Industries (2020 - 2022)
+- Designed and maintained relational database schemas on PostgreSQL, implementing database migrations and optimizing query indexes.
+- Constructed CI/CD deployment pipelines using GitHub Actions, automating container builds and test executions.
+- Collaborated with product managers to define technical requirements and API specifications.
+
+EDUCATION
+Bachelor of Science in Computer Science | University of Washington (2016 - 2020)
+- Graduated Cum Laude
+- Coursework: Data Structures, Distributed Systems, Database Design
+
+PROJECTS
+OpenSource VectorSearch Agent (2023)
+- Created a lightweight Python agent using LangChain and Qdrant to perform semantic search over local PDF folders.
+- Gathered over 200 stars on GitHub.

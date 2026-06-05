@@ -1,0 +1,19 @@
+Interview Feedback Notes: John Doe
+Role: Senior Backend Engineer
+Interview Date: 2026-06-01
+Interviewer: Sarah Jenkins (Lead Backend Architect)
+
+Feedback For: Technical Architecture & System Design Round
+
+Question: Can you explain how you designed the candidate search performance optimization at CloudTech?
+Answer: John walked through the migration from a standard PostgreSQL search query to an indexed Qdrant and Elasticsearch configuration. He described how they set up full-text indexes and mapped resume properties. He showed deep knowledge of query tuning and caching patterns.
+
+Question: What is your experience with Docker and Kubernetes?
+Answer: He runs Kubernetes in production for orchestration at his current role. He explained the lifecycle of a pod and how he configures Horizontal Pod Autoscaling (HPA) using memory and CPU utilization metrics. Very strong answers here.
+
+Question: Tell me about a time you had to handle a conflict in a team.
+Answer: He described a technical disagreement with a colleague regarding REST vs gRPC for internal communications. He resolved it by setting up a small benchmark test to measure latency differences, proving gRPC made sense for their payload sizes but REST was better for the external client facing interfaces. It was a very data-driven resolution.
+
+Interviewer Subjective Comments (Culture Fit):
+The candidate was extremely polite. However, I feel he might be a bit too quiet and might not fit our fast-paced startup culture. He didn't seem as high-energy or aggressive as other candidates. I prefer engineers who are more outspoken and dominant.
+Score: 4/5 (Strong technical capability, but unsure about culture fit vibes)

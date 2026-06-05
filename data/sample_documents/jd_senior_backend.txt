@@ -1,0 +1,19 @@
+Job Description: Senior Backend Engineer
+Department: Engineering
+Location: Seattle, WA (Hybrid)
+
+ABOUT THE ROLE
+We are looking for a Senior Backend Engineer to join our core platform team. You will be responsible for building next-generation APIs, scaling search infrastructure, and deploying containerized microservices in cloud environments.
+
+RESPONSIBILITIES
+- Design and maintain highly scalable backend microservices using Python (FastAPI/Flask) or Go.
+- Optimize database performance and implement vector indexing solutions.
+- Lead architecture decisions for distributed transaction processing.
+- Mentor junior engineers and establish best practices in coding standards.
+
+REQUIREMENTS
+- 5+ years of software engineering experience focusing on backend systems.
+- Strong proficiency in Python or Go.
+- Production experience with Docker, Kubernetes, and AWS services.
+- Familiarity with Vector Databases (such as Qdrant or Pinecone) and search engines (Elasticsearch).
+- Strong database optimization skills (PostgreSQL, Redis).

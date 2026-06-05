@@ -1,0 +1,44 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+
+# Local Databases (SQLite & Milvus Lite)
+*.db
+milvus_local.db/
+milvus_local_test.db/
+metadata.db
+metadata_test.db
+metadata_test.db-journal
+
+# Uploads & Temp Data
+backend/data/uploaded/*
+!backend/data/uploaded/.gitkeep
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Log Files
+*.log
